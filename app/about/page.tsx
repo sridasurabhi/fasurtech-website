@@ -27,7 +27,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="text-xl text-foreground/70 leading-relaxed">
-              From legacy IT expertise to autonomous intelligence leadership - we're transforming how enterprises leverage AI to drive innovation and growth.
+              From legacy IT expertise to autonomous intelligence leadership - we&apos;re transforming how enterprises leverage AI to drive innovation and growth.
             </p>
           </motion.div>
         </div>
@@ -88,7 +88,7 @@ export default function AboutPage() {
               </p>
 
               <p>
-                Today, we've evolved into a next-generation AI and Data Intelligence firm. We combine our proven enterprise expertise with cutting-edge autonomous agent technology — building Multi-Agent Frameworks, Agentic Data Platforms, and AI-Powered QA capabilities that bridge the gap between legacy IT investments and the AI-first future. Our heritage gives us something pure technology firms lack: deep understanding of real enterprise environments, constraints, and the true cost of failure.
+                Today, we&apos;ve evolved into a next-generation AI and Data Intelligence firm. We combine our proven enterprise expertise with cutting-edge autonomous agent technology — building Multi-Agent Frameworks, Agentic Data Platforms, and AI-Powered QA capabilities that bridge the gap between legacy IT investments and the AI-first future. Our heritage gives us something pure technology firms lack: deep understanding of real enterprise environments, constraints, and the true cost of failure.
               </p>
             </div>
           </div>
@@ -103,7 +103,7 @@ export default function AboutPage() {
               <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
                 <Building2 className="w-4 h-4 text-primary" />
               </div>
-              <h3 className="text-xl font-bold text-foreground">Organizations We've Served</h3>
+              <h3 className="text-xl font-bold text-foreground">Organizations We&apos;ve Served</h3>
             </div>
             <div className="flex flex-wrap gap-3">
               {[
@@ -276,7 +276,7 @@ export default function AboutPage() {
             Ready to Work Together?
           </h2>
           <p className="text-xl text-foreground/70 mb-8 max-w-2xl mx-auto">
-            Let's explore how Fasurtech can help transform your organization with AI.
+            Let&apos;s explore how Fasurtech can help transform your organization with AI.
           </p>
           <Link
             href="/contact"

@@ -288,7 +288,7 @@ export default function ManagedServicesPage() {
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold mb-6 text-foreground">Ready to Modernize Your IT Operations?</h2>
           <p className="text-xl text-foreground/70 mb-8 max-w-2xl mx-auto">
-            Let's assess your current environment and design a managed services plan that fits your needs.
+            Let&apos;s assess your current environment and design a managed services plan that fits your needs.
           </p>
           <Link
             href="/contact"

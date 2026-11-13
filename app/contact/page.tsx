@@ -60,7 +60,7 @@ export default function ContactPage() {
             className="max-w-4xl mx-auto text-center"
           >
             <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground">
-              Let's Build Something Great Together
+              Let&apos;s Build Something Great Together
             </h1>
 
             <p className="text-xl text-foreground/70 leading-relaxed">
@@ -79,7 +79,7 @@ export default function ContactPage() {
               <div>
                 <h2 className="text-3xl font-bold mb-6 text-foreground">Get in Touch</h2>
                 <p className="text-foreground/70 mb-8">
-                  Whether you're looking to start a new AI initiative or modernize existing systems, we're here to help.
+                  Whether you&apos;re looking to start a new AI initiative or modernize existing systems, we&apos;re here to help.
                 </p>
               </div>
 
@@ -157,7 +157,7 @@ export default function ContactPage() {
 
                 {submitStatus === 'success' && (
                   <div className="mb-6 p-4 bg-primary/10 border border-primary/20 rounded-lg">
-                    <p className="text-primary font-semibold">Thank you! We'll be in touch soon.</p>
+                    <p className="text-primary font-semibold">Thank you! We&apos;ll be in touch soon.</p>
                   </div>
                 )}
 

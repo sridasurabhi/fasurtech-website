@@ -53,7 +53,7 @@ export default function AIQAPage() {
               From Manual Testing to Autonomous Quality
             </h2>
             <p className="text-xl text-foreground/70">
-              Building on our proven testing foundation, we've evolved QA into an AI-driven discipline that delivers faster, more comprehensive quality assurance.
+              Building on our proven testing foundation, we&apos;ve evolved QA into an AI-driven discipline that delivers faster, more comprehensive quality assurance.
             </p>
           </div>
 

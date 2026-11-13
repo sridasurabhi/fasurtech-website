@@ -323,7 +323,7 @@ export default function AITransformationPage() {
               <div className="absolute top-8 left-0 right-0 h-0.5 bg-gradient-to-r from-slate-500/30 via-violet-500/30 via-amber-500/30 to-primary/60" />
 
               <div className="grid grid-cols-6 gap-4">
-                {timelineEvents.map((event, idx) => (
+                {timelineEvents.map((event) => (
                   <motion.div
                     key={event.year}
                     variants={itemVariants}
@@ -521,7 +521,7 @@ export default function AITransformationPage() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full mb-8">
               <Sparkles className="w-4 h-4 text-primary" />
-              <span className="text-sm font-semibold text-primary">Ready to See What We've Built?</span>
+              <span className="text-sm font-semibold text-primary">Ready to See What We&apos;ve Built?</span>
             </div>
             <h2 className="text-4xl font-bold text-foreground mb-4">
               The Transformation Is Already Delivering Results
@@ -542,7 +542,7 @@ export default function AITransformationPage() {
                 href="/contact"
                 className="inline-flex items-center gap-2 px-8 py-4 border-2 border-primary text-primary hover:bg-primary hover:text-background font-semibold rounded-full transition-all"
               >
-                Let's Talk
+                Let&apos;s Talk
               </Link>
             </div>
           </motion.div>

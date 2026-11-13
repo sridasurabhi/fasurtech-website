@@ -72,7 +72,7 @@ export default function HealthcarePage() {
               <Activity className="w-10 h-10 text-primary mb-4" />
               <h3 className="text-xl font-bold mb-3 text-foreground">Operational Inefficiency</h3>
               <p className="text-foreground/70">
-                Manual workflows, administrative burden, and resource constraints limit healthcare providers' ability to focus on patient care.
+                Manual workflows, administrative burden, and resource constraints limit healthcare providers&apos; ability to focus on patient care.
               </p>
             </motion.div>
 

@@ -62,7 +62,7 @@ export default function AIStrategyPage() {
               </div>
               <h3 className="text-xl font-bold mb-3 text-foreground">AI Readiness Assessment</h3>
               <p className="text-foreground/70">
-                Comprehensive evaluation of your organization's current capabilities, data maturity, and readiness for AI adoption.
+                Comprehensive evaluation of your organization&apos;s current capabilities, data maturity, and readiness for AI adoption.
               </p>
             </motion.div>
 
@@ -222,7 +222,7 @@ export default function AIStrategyPage() {
             Ready to Define Your AI Strategy?
           </h2>
           <p className="text-xl text-foreground/70 mb-8 max-w-2xl mx-auto">
-            Let's develop a comprehensive AI roadmap tailored to your organization's unique needs and objectives.
+            Let&apos;s develop a comprehensive AI roadmap tailored to your organization&apos;s unique needs and objectives.
           </p>
           <Link
             href="/contact"

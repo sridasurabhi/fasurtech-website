@@ -216,7 +216,7 @@ export default function ClientsPage() {
               Proven Results
             </motion.h2>
             <motion.p variants={itemVariants} className="text-xl text-foreground/70 max-w-2xl mx-auto text-center mb-16">
-              A sample of the measurable outcomes we've delivered
+              A sample of the measurable outcomes we&apos;ve delivered
             </motion.p>
 
             <div className="grid md:grid-cols-3 gap-8">
@@ -243,7 +243,7 @@ export default function ClientsPage() {
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold mb-6 text-foreground">Join Our Client Roster</h2>
           <p className="text-xl text-foreground/70 mb-8 max-w-2xl mx-auto">
-            Whether you're modernizing legacy infrastructure or deploying AI for the first time, we bring the same commitment to every engagement.
+            Whether you&apos;re modernizing legacy infrastructure or deploying AI for the first time, we bring the same commitment to every engagement.
           </p>
           <Link
             href="/contact"

@@ -61,7 +61,7 @@ export default function PublicSectorPage() {
               <FileText className="w-10 h-10 text-primary mb-4" />
               <h3 className="text-xl font-bold mb-3 text-foreground">Legacy Systems</h3>
               <p className="text-foreground/70">
-                Decades-old technology infrastructure that's costly to maintain and difficult to integrate with modern solutions.
+                Decades-old technology infrastructure that&apos;s costly to maintain and difficult to integrate with modern solutions.
               </p>
             </motion.div>
 

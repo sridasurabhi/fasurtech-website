@@ -146,7 +146,7 @@ export default function AIPortfolioPage() {
               className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full mb-8"
             >
               <Briefcase className="w-4 h-4 text-primary" />
-              <span className="text-sm font-semibold text-primary">AI Solutions We've Built</span>
+              <span className="text-sm font-semibold text-primary">AI Solutions We&apos;ve Built</span>
             </motion.div>
 
             <motion.h1
@@ -196,7 +196,7 @@ export default function AIPortfolioPage() {
             <div className="inline-block bg-white border border-border rounded-2xl px-10 py-10 max-w-xl">
               <h2 className="text-2xl font-bold text-foreground mb-3">Have a Similar Challenge?</h2>
               <p className="text-foreground/60 mb-6">
-                These systems were built for real enterprises facing real bottlenecks. Let's talk about yours.
+                These systems were built for real enterprises facing real bottlenecks. Let&apos;s talk about yours.
               </p>
               <Link
                 href="/contact"
