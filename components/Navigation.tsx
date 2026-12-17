@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Menu, X, ChevronDown } from 'lucide-react';
@@ -42,8 +42,29 @@ function Dropdown({
   setActive: (v: string | null) => void;
 }) {
   const open = active === id;
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent | TouchEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setActive(null);
+    };
+    const closeOnEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setActive(null);
+    };
+    document.addEventListener('mousedown', close);
+    document.addEventListener('touchstart', close);
+    document.addEventListener('keydown', closeOnEscape);
+    return () => {
+      document.removeEventListener('mousedown', close);
+      document.removeEventListener('touchstart', close);
+      document.removeEventListener('keydown', closeOnEscape);
+    };
+  }, [open, setActive]);
+
   return (
     <div
+      ref={ref}
       className="relative"
       onMouseEnter={() => setActive(id)}
       onMouseLeave={() => setActive(null)}
@@ -53,6 +74,8 @@ function Dropdown({
       }}
     >
       <button
+        type="button"
+        onClick={() => setActive(id)}
         aria-expanded={open}
         aria-haspopup="true"
         className={`flex items-center gap-1.5 px-3 py-2 text-[14px] font-medium transition-colors ${
